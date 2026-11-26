@@ -1,8 +1,8 @@
 # Monitoring S
 
-Личная Windows-панель серверов и VPN. **0.1.0 — интерактивная демонстрация, реальный VPS не подключён.**
+Личная Windows-панель серверов и VPN. **0.1.1 — интерактивная демонстрация, реальный VPS не подключён.**
 
-**[Скачать portable без установки](https://github.com/butvinskiyvsr-cmyk/monitoring-s-releases/releases/latest/download/Monitoring-S-Portable-0.1.0.exe)** · **[Установщик Windows](https://github.com/butvinskiyvsr-cmyk/monitoring-s-releases/releases/latest/download/Monitoring-S-Setup-0.1.0.exe)** · **[Дорожная карта](ROADMAP.md)** · [Все выпуски](https://github.com/butvinskiyvsr-cmyk/monitoring-s-releases/releases)
+**[Скачать portable без установки](https://github.com/butvinskiyvsr-cmyk/monitoring-s-releases/releases/download/v0.1.1/Monitoring-S-Portable-0.1.1.exe)** · **[Установщик Windows](https://github.com/butvinskiyvsr-cmyk/monitoring-s-releases/releases/download/v0.1.1/Monitoring-S-Setup-0.1.1.exe)** · **[Дорожная карта](ROADMAP.md)** · [Все выпуски](https://github.com/butvinskiyvsr-cmyk/monitoring-s-releases/releases)
 
 ![Обзор сервера — вымышленные данные](docs/images/overview.png)
 
@@ -21,6 +21,8 @@
 ## Модель работы
 
 Приложение — мост: открыл → посмотрел → при необходимости выполнил действие → закрыл. VPS и VPN работают независимо. Настоящие подключения через OneDash и агент Ubuntu появятся после согласования демо.
+
+[Как будет подключаться сервер: SSH-ключ или пароль, OneDash API и определение региона](CONNECTION.md). Регион вручную не выбирается: без фактических данных показывается «Регион не определён».
 
 В установленной версии подготовлена проверка новых стабильных выпусков GitHub при запуске и каждые 6 часов. Загрузка и установка — по кнопке. Portable обновляется вручную. Полный переход между двумя установленными версиями ещё предстоит проверить.
 
