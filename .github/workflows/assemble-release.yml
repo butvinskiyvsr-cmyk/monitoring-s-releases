@@ -6,6 +6,10 @@ on:
         description: Existing draft release tag
         required: true
         type: string
+      release_id:
+        description: Existing draft release numeric ID
+        required: true
+        type: string
 permissions:
   contents: write
 jobs:
@@ -15,6 +19,7 @@ jobs:
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       RELEASE_TAG: ${{ inputs.tag }}
+      RELEASE_ID: ${{ inputs.release_id }}
     steps:
       - uses: actions/checkout@v7
       - name: Assemble and verify draft artifacts
