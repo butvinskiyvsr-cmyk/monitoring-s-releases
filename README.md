@@ -1,8 +1,10 @@
 # Мониторинг сервера
 
-**0.5.0 — выбор и запуск VPN-клиента Windows с индикатором процесса.**
+**0.5.1 — выбор и запуск VPN-клиента Windows с индикатором процесса.**
 
-**[Установщик с обновлениями](https://github.com/butvinskiyvsr-cmyk/monitoring-s-releases/releases/download/v0.5.0/Monitoring-S-Setup-0.5.0.exe)** · [Portable](https://github.com/butvinskiyvsr-cmyk/monitoring-s-releases/releases/download/v0.5.0/Monitoring-S-Portable-0.5.0.exe) · [Подключение](CONNECTION.md) · [Дорожная карта](ROADMAP.md)
+В 0.5.1 исправлен жёлтый статус уже работающего клиента, когда Windows разрешает ограниченное чтение пути, но запрещает более широкую проверку процесса. Перезапуск VPN и повышение прав мониторинга для этого сценария не требуются.
+
+**[Установщик с обновлениями](https://github.com/butvinskiyvsr-cmyk/monitoring-s-releases/releases/download/v0.5.1/Monitoring-S-Setup-0.5.1.exe)** · [Portable](https://github.com/butvinskiyvsr-cmyk/monitoring-s-releases/releases/download/v0.5.1/Monitoring-S-Portable-0.5.1.exe) · [Подключение](CONNECTION.md) · [Дорожная карта](ROADMAP.md)
 
 ![Первый запуск без серверов и доступов](docs/images/overview.png)
 
